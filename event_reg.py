@@ -34,7 +34,7 @@ class Event:
 if __name__ == "__main__":
     # 1. Create instances of events
     tech_summit = Event("Global Tech Summit", max_capacity=3)
-    art_workshop = Event("Watercolor Painting 101", max_capacity=2)
+    art_workshop = Event("Gujarath Trip", max_capacity=2)
 
     print("--- Initializing Event Registration System ---")
 
