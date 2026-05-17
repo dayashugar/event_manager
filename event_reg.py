@@ -1,4 +1,6 @@
-import pandas
+x=y/0
+print("You're gone case !")
+exit(0)
 class Event:
     """Represents a single event."""
     def __init__(self, name, max_capacity):
