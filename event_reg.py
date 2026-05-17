@@ -1,4 +1,4 @@
-import requests
+import pandas
 class Event:
     """Represents a single event."""
     def __init__(self, name, max_capacity):
