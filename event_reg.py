@@ -39,7 +39,7 @@ if __name__ == "__main__":
     print("--- Initializing Event Registration System ---")
 
     # 2. Try registering attendees to the Tech Summit
-    tech_summit.register_attendee("Alice Smith")
+    tech_summit.register_attendee("Arvind shetty")
     tech_summit.register_attendee("Bob Jones")
     tech_summit.register_attendee("Charlie Brown")
     
@@ -47,8 +47,8 @@ if __name__ == "__main__":
     tech_summit.register_attendee("Diana Prince")
 
     # 3. Register someone to the Art Workshop
-    art_workshop.register_attendee("Alice Smith")  # Same person can join different events
-    art_workshop.register_attendee("Alice Smith")  # Handles duplicate prevention check
+    art_workshop.register_attendee("Arvind shetty")  # Same person can join different events
+    art_workshop.register_attendee("Arvind shetty")  # Handles duplicate prevention check
 
     # 4. View final status summary
     tech_summit.display_info()
